@@ -44,22 +44,52 @@ To be able sending multi-channel messages you have to had Infobip account.
 
 ### [Contacts:](#contacts)
 
----------------------------------------------------------------------------------
+To be able send to Jira users messages you need to setup phone numbers.
 
+It is possible to do with 2 ways:
 
-
-
-
-
-
-
+1. Go to Jira Administration > Add-ons > _Beeper Configuration_ > _Beeper Contacts_. Click _Beeper Contacts_.
 
 <center><img src="contacts.png"/></center>
 
+Then put username and phone numbers.
+
+2. Go to user profile.
+
 <center><img src="profile.png"/></center>
 
+Then setup phone number.
+
+### [Send Message Post Function:](#postfunction)
+
+1. Go to workflow Post Functions and select _Send Infobip Message_.
 <center><img src="pf-select.png"/></center>
+
+2. Setup message text and choose appropriate destination.
 
 <center><img src="pf-edit.png"/></center>
 
+Substitution variables:
+```
+{{issue_key}}
+{{issue_link}}
+{{issue_type}}
+{{issue_summary}}
+{{issue_description}}
+{{issue_status}}
+{{issue_priority}}
+{{issue_project_key}}
+{{issue_project_name}}
+{{issue_resolution}}
+{{issue_assignee_id}}
+{{issue_reporter_id}}
+{{issue_creator_id}}
+{{issue_assignee_name}}
+{{issue_reporter_name}}
+{{issue_creator_name}}
+```
+
+### [Examples:](#examples)
+
+1. SMS Message
 <center><img src="smsview.png"/></center>
