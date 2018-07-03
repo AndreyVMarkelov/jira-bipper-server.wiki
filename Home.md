@@ -33,11 +33,12 @@ To be able sending multi-channel messages you have to had Infobip account.
 
 <center><img src="admin.png"/></center>
 
-2.1 Click _Setup Account Key_ if you already have generated account key. Then enter sender name, account key and click _Ok_.
+2.1 Click _Setup API Key_ if you already have generated account key. Then enter sender name, account key and click _Save_.
 
 <center><img src="setupKey.png"/></center>
 
-2.2 Click _Generate Infobip Account Key_ if you want to generate new account key for the plugin. Then enter sender name, account ID, username, password and click _Ok_.
+
+2.2 Click _Generate Infobip API Key_ if you want to generate new API key for the plugin. Then enter sender name, account key, username, password and click _Save_.
 
 <center><img src="generateKey.png"/></center>
 
