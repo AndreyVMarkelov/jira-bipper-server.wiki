@@ -29,17 +29,29 @@ This installation method is the quickest way. You can also install by file uploa
 
 To be able sending multi-channel messages you have to had Infobip account.
 
-To setup Infobip account details go to Jira Administration > Add-ons > AM Utils. Click Attachment Listener Settings.
+1. To setup Infobip account details go to Jira Administration > Add-ons > _Beeper Configuration_ > _Beeper Settings_. Click _Beeper Settings_.
+
+<center><img src="admin.png"/></center>
+
+2.1 Click _Setup Account Key_ if you already have generated account key. Then enter sender name, account key and click _Ok_.
+
+<center><img src="setupKey.png"/></center>
+
+2.2 Click _Generate Infobip Account Key_ if you want to generate new account key for the plugin. Then enter sender name, account ID, username, password and click _Ok_.
+
+<center><img src="generateKey.png"/></center>
+
+### [Contacts:](#contacts)
 
 ---------------------------------------------------------------------------------
 
 
 
-<center><img src="admin.png"/></center>
 
-<center><img src="setupKey.png"/></center>
 
-<center><img src="generateKey.png"/></center>
+
+
+
 
 <center><img src="contacts.png"/></center>
 
