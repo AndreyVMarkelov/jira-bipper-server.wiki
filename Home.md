@@ -1,23 +1,27 @@
-Welcome to the jira-bipper-server wiki!
+## Multi-Channel Notifications sender with Infobip for Jira.
 
-Installing AM Utils is a standard procedure and is done via Universal Plugin Manager (UPM). For more information about UPM, refer to Atlassian documentation.
+### [Installation and upgrade:](#installation)
+
+Installing _Beeper – Multi-Channel Notifications_ is a standard procedure and is done via Universal Plugin Manager (UPM). For more information about UPM, refer to [Atlassian documentation](https://confluence.atlassian.com/upm/about-the-universal-plugin-manager-305759439.html).
 
 To install add-ons you must have Admin permissions in Jira.
-Installing directly from Atlassian Marketplace
 
-If you are connected to the Atlassian Marketplace website from your Jira administration console, you can install AM Utils directly from the Marketplace. For more information, see Atlassian documentation on installing add-ons.
+#### Installing directly from Atlassian Marketplace
 
-    Log into your Jira as Admin.
-    In the cog wheel menu, go to Add-ons.
-    In the search field of the Find new add-ons section, search for AM Utils for Jira app.
+If you are connected to the Atlassian Marketplace website from your Jira administration console, you can install _Beeper – Multi-Channel Notifications_ directly from the Marketplace. For more information, see [Atlassian documentation on installing add-ons](https://confluence.atlassian.com/upm/installing-add-ons-273875715.html#Installingadd-ons-Installingadd-onsdirectlyfromAtlassianMarketplace).
+
+1. Log into your Jira as Admin.
+2. In the cog wheel menu, go to Add-ons.
+3. In the search field of the Find new add-ons section, search for _Beeper – Multi-Channel Notifications_ for Jira app.
 
 This installation method is the quickest way. You can also install by file upload, as described in the next section.
-Installing by file upload
 
-    Download the AM Utils file from the Atlassian Marketplace.
-    Log into your Jira as Admin.
-    From Jira administration console, click the Manage add-ons link.
-    Click Upload add-on and select the file you downloaded, and click Upload.
+#### Installing by file upload
+
+1. Download the _Beeper – Multi-Channel Notifications_ file from the Atlassian Marketplace.
+2. Log into your Jira as Admin.
+3. From Jira administration console, click the Manage add-ons link.
+4. Click Upload add-on and select the file you downloaded, and click Upload.
 
 ---------------------------------------------------------------------------------
 
