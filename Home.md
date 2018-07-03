@@ -25,6 +25,12 @@ This installation method is the quickest way. You can also install by file uploa
 3. From Jira administration console, click the Manage add-ons link.
 4. Click Upload add-on and select the file you downloaded, and click Upload.
 
+### [Setup Infobip Account:](#account)
+
+To be able sending multi-channel messages you have to had Infobip account.
+
+To setup Infobip account details go to Jira Administration > Add-ons > AM Utils. Click Attachment Listener Settings.
+
 ---------------------------------------------------------------------------------
 
 
