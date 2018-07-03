@@ -4,9 +4,9 @@
 
 Installing _Beeper – Multi-Channel Notifications_ is a standard procedure and is done via Universal Plugin Manager (UPM). For more information about UPM, refer to [Atlassian documentation](https://confluence.atlassian.com/upm/about-the-universal-plugin-manager-305759439.html).
 
-<aside class="warning">
+```
 To install add-ons you must have Admin permissions in Jira.
-</aside>
+```
 
 #### Installing directly from Atlassian Marketplace
 
